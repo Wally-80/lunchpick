@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Random lunch picker - Never struggle with what to eat again!">
+  <title>🍽️ LunchPick - Your Perfect Meal Awaits</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="title">🍽️ LunchPick</h1>
+      <p class="subtitle">Discover your perfect meal in seconds</p>
+    </header>
+    
+    <section class="picker-section">
+      <div class="actions">
+        <button id="pick-btn" class="btn btn-primary">
+          <span class="btn-text">Pick My Lunch</span>
+          <span class="btn-icon">🎲</span>
+        </button>
+        <button id="clear-btn" class="btn btn-secondary">
+          <span class="btn-text">Clear</span>
+          <span class="btn-icon">✨</span>
+        </button>
+      </div>
+      
+      <div id="result" class="result">
+        <div class="result-placeholder">Click "Pick My Lunch" to get started!</div>
+      </div>
+    </section>
+  </main>
+  
+  <div class="background-decoration"></div>
+  <script src="app.js"></script>
+</body>
+</html>
